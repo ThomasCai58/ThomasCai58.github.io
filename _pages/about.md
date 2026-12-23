@@ -11,7 +11,7 @@ archive_live: false
 
 <span class="anchor" id="about-me"></span>
 
-# 👋 About Me
+# <a href="/archive/" target="_blank" rel="noopener" style="text-decoration:none; color:inherit;" title="Photography Archive">👋</a> About Me
 
 Hi, I'm **SongLin Cai**, a third-year mathematics student at [The Hong Kong University of Science and Technology](https://hkust.edu.hk/), specializing in Financial and Actuarial Mathematics.
 
