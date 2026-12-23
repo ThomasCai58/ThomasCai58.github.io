@@ -15,11 +15,7 @@ archive_live: false
 
 Hi, I'm **SongLin Cai**, a third-year mathematics student at [The Hong Kong University of Science and Technology](https://hkust.edu.hk/), specializing in Financial and Actuarial Mathematics.
 
-I'm interested in quantitative finance and software engineering. I've analyzed bond spreads in Shanghai, built robots with HKUST ENTERPRIZE, and led backend development on a six-person team building a platform for Love 21 Foundation.
-
-I pick up a camera when I can't quite put a feeling into words. Sometimes I photograph people. What I'm trying to hold on to is {% if page.archive_live %}<a href="/archive/" aria-label="Time — open my photography archive" style="color: inherit; text-decoration: none; border-bottom: none;">time</a>{% else %}time{% endif %}.
-
-<span id="-internships"></span><span class="anchor" id="work-experience"></span>
+**I am currently seeking internship opportunities in AI Agent Development and Backend Engineering.** Feel free to reach out!
 
 # 💻 Experience
 
