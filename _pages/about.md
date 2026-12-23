@@ -6,7 +6,6 @@ author_profile: true
 redirect_from:
   - /about/
   - /about.html
-# Set to true after the photography site is live at /archive/.
 archive_live: false
 ---
 
@@ -16,7 +15,7 @@ archive_live: false
 
 Hi, I'm **SongLin Cai**, a third-year mathematics student at [The Hong Kong University of Science and Technology](https://hkust.edu.hk/), specializing in Financial and Actuarial Mathematics.
 
-I'm interested in quantitative finance and software engineering. I’ve analyzed bond spreads in Shanghai, built robots with HKUST ENTERPRIZE, and led backend development on a six-person team building a platform for Love 21 Foundation.
+I'm interested in quantitative finance and software engineering. I've analyzed bond spreads in Shanghai, built robots with HKUST ENTERPRIZE, and led backend development on a six-person team building a platform for Love 21 Foundation.
 
 I pick up a camera when I can't quite put a feeling into words. Sometimes I photograph people. What I'm trying to hold on to is {% if page.archive_live %}<a href="/archive/" aria-label="Time — open my photography archive" style="color: inherit; text-decoration: none; border-bottom: none;">time</a>{% else %}time{% endif %}.
 
@@ -24,13 +23,8 @@ I pick up a camera when I can't quite put a feeling into words. Sometimes I phot
 
 # 💻 Experience
 
-**Solomon Learning Limited** · Hong Kong  
-AI Software Engineer Intern · Dec 2026 – Present
-
-**China Industrial International Trust Limited** · Shanghai  
-Fixed Income Research Intern · Dec 2025 – Feb 2026
-
-I analyzed credit risk across more than 200 corporate and municipal issuers using Wind data. I used SQL to clean 10,000+ records spanning more than five years and built Excel VBA tools to flag unusual credit spreads for review.
+- *2026.12 – Present*, **Solomon Learning Limited**, AI Software Engineer Intern, Hong Kong.
+- *2025.12 – 2026.02*, **China Industrial International Trust Limited**, Fixed Income Research Intern, Shanghai.
 
 <span id="-news"></span><span class="anchor" id="project-list"></span>
 
@@ -55,9 +49,8 @@ I led the development of *Dummy*, a moving target with rotating armor plates tha
 # 🎖 Honors and Awards
 
 - **[Talent Development Scholarship (TDS)](https://www.edb.gov.hk/en/edu-system/postsecondary/local-higher-edu/publicly-funded-programmes/scholarship.html)** · HKSAR Government Scholarship Fund
-- **Second Place** · Morgan Stanley Code to Give, Love 21 Digital Platform
+- **Second Place** · Morgan Stanley Code to Give
 - **Second Prize** · DJI RoboMaster 2025 University Championship, Final Tournament
-- **A\*** · Independent Project Qualification, *Technical Analysis of the Long March Series Rockets*
 
 <span id="-educations"></span><span class="anchor" id="academic-background"></span>
 
@@ -75,5 +68,3 @@ Sep 2021 – Jun 2024
 
 **15th National Games** · Hong Kong Volunteer Programme  
 Certification Services Assistant · Nov – Dec 2025
-
-I helped participants resolve problems with their accreditation cards and issued temporary passes.
